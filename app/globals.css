@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#__next {
+  height: 100%;
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(135deg, #4b3b2b 0%, #6a513a 100%);
+  color: #d1b89d;
+}
+
+.font-playfair {
+  font-family: 'Playfair Display', serif;
+}
+
+/* Coffee colors */
+.bg-coffee-bg {
+  background: rgba(245, 235, 221, 0.1);
+}
+
+.bg-coffee-primary {
+  background-color: #a67b5b;
+}
+
+.bg-coffee-primary-dark {
+  background-color: #533b27;
+}
+
+.bg-coffee-secondary {
+  background-color: #876c4f;
+}
+
+.bg-coffee-secondary-dark {
+  background-color: #4a3a24;
+}
+
+.text-coffee-text {
+  color: #d1b89d;
+}
+
+.text-coffee-text-light {
+  color: #e9dcca;
+}
